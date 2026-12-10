@@ -1,0 +1,21 @@
+{
+  "name": "devbuddy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --dns-result-order=ipv4first src/bot.js",
+    "dev": "node --dns-result-order=ipv4first --watch src/bot.js",
+    "db:migrate": "node src/scripts/migrate.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1",
+    "telegraf": "^4.16.3"
+  },
+  "type": "module"
+}
